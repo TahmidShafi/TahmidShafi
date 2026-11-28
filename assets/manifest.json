@@ -1,9 +1,9 @@
 {
   "mode": "live",
-  "generated_at": "2026-11-28T00:50:44Z",
-  "run_date": "2026-11-28",
-  "run_number": "12",
-  "commit": "a2e811cbc6ec19b3d0d33ab4941750e6881f8449",
+  "generated_at": "2026-11-28T23:06:56Z",
+  "run_date": "2026-11-29",
+  "run_number": "13",
+  "commit": "e1a8d00a807f3150ef9c7b5ab9e589a068bef4da",
   "login": "TahmidShafi",
   "season": "hemonto",
   "extract": {
@@ -58,7 +58,7 @@
     {
       "name": "calendar.fresh",
       "ok": true,
-      "detail": "latest day lags run date by 0d",
+      "detail": "latest day lags run date by 1d",
       "severity": "hard"
     },
     {
@@ -184,7 +184,7 @@
     {
       "name": "svg.gauge-dark.svg.size",
       "ok": true,
-      "detail": "10169 bytes",
+      "detail": "10078 bytes",
       "severity": "hard"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "svg.gauge-light.svg.size",
       "ok": true,
-      "detail": "10169 bytes",
+      "detail": "10078 bytes",
       "severity": "hard"
     },
     {
